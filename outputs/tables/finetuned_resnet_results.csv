@@ -1,0 +1,13 @@
+model,label_budget,seed,validation_macro_f1
+fine_tuned_resnet,10,42,0.39487220516413063
+fine_tuned_resnet,10,43,0.37579041364179766
+fine_tuned_resnet,10,44,0.34362652547451356
+fine_tuned_resnet,50,42,0.6825988828705158
+fine_tuned_resnet,50,43,0.7308693256098027
+fine_tuned_resnet,50,44,0.6829484317558538
+fine_tuned_resnet,200,42,0.8834741244189352
+fine_tuned_resnet,200,43,0.8898597128666716
+fine_tuned_resnet,200,44,0.8826674852225803
+fine_tuned_resnet,All,42,0.9624786727363602
+fine_tuned_resnet,All,43,0.9610886552337329
+fine_tuned_resnet,All,44,0.9644049124645064

@@ -1,0 +1,13 @@
+model,label_budget,seed,validation_macro_f1
+histogram_logreg,10,42,0.4598098685505431
+histogram_logreg,10,43,0.48125281914188933
+histogram_logreg,10,44,0.46308412365543283
+histogram_logreg,50,42,0.5317533680791469
+histogram_logreg,50,43,0.5650638613482981
+histogram_logreg,50,44,0.5556968951455821
+histogram_logreg,200,42,0.6011471481209167
+histogram_logreg,200,43,0.5891423373481264
+histogram_logreg,200,44,0.5897319328063811
+histogram_logreg,All,42,0.6182737706238906
+histogram_logreg,All,43,0.6182737706238906
+histogram_logreg,All,44,0.6182737706238906
