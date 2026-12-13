@@ -1,0 +1,5 @@
+Labels per class,Recommended model,Expected Macro-F1,Reason
+10,Frozen ResNet-50 embeddings,About 0.78,Best result when labels are extremely scarce.
+50,Frozen ResNet-50 embeddings,About 0.90,Strong result with modest labeling effort.
+200,Frozen ResNet-50 embeddings,About 0.93,Slightly outperformed fine-tuning at this budget.
+All available labels,Fine-tuned ResNet-50,About 0.96–0.97,Best overall performance with enough data and compute.
