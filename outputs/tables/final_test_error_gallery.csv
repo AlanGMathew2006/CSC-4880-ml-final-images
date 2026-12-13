@@ -1,0 +1,13 @@
+test_position,true_label,predicted_label,explanation
+1750,PermanentCrop,AnnualCrop,The image shows elongated rectangular agricultural parcels with similar green and brown field textures. The model likely interpreted this repeating cultivated pattern as AnnualCrop because the image does not show a visually distinctive permanent-crop pattern.
+3955,HerbaceousVegetation,Highway,The scene contains broad brown and green regions with narrow linear boundaries that may resemble a road or roadside corridor from above. The model may have focused on these long features instead of the surrounding herbaceous land cover.
+3006,Highway,River,"The highway appears as a narrow diagonal corridor bordered by dark green vegetation. Its elongated shape and darker surroundings may resemble a river channel, causing the River prediction."
+2249,PermanentCrop,AnnualCrop,The image contains large rectangular agricultural fields with mixed green and muted brown colors. AnnualCrop and PermanentCrop can have similar field geometry and vegetation texture at this resolution.
+2651,Highway,River,The bright narrow roadway runs through a heavily vegetated region. Its long linear structure may look similar to a river or canal when viewed from above.
+3381,AnnualCrop,PermanentCrop,The image shows a patchwork of clearly divided agricultural fields. The model recognized agricultural land but likely could not reliably distinguish annual crops from permanent crops.
+454,HerbaceousVegetation,AnnualCrop,The image is dominated by a light brown textured surface that may resemble a dry or harvested field. The model may have interpreted this vegetation pattern as AnnualCrop rather than HerbaceousVegetation.
+3828,Forest,HerbaceousVegetation,"The forest image appears dark and visually uniform, with limited visible tree structure at this resolution. The model may have interpreted the low-detail vegetation texture as HerbaceousVegetation."
+509,Highway,River,"This image contains a long straight gray corridor separating green and brown land areas. Although it is a highway, its narrow shape and adjacent darker regions may appear similar to a river channel."
+2899,River,Highway,"The river corridor appears narrow and linear in this image. The model may have confused the riverbank structure or water boundary with a roadway, leading to the Highway prediction."
+3981,River,AnnualCrop,"A water feature is visible, but large agricultural-looking parcels occupy much of the image. The model may have focused more on the rectangular surrounding land patterns than on the river."
+849,AnnualCrop,PermanentCrop,The image contains geometric field parcels with brown and green vegetation patterns. The model recognized agricultural land but likely could not separate AnnualCrop from PermanentCrop.
